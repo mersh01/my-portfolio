@@ -1,8 +1,8 @@
 import React from 'react';
-import { motion } from 'framer-motion';
+import { motion, Variants } from 'framer-motion';
 
 /* ── Animation variants ── */
-const fadeInUp = {
+const fadeInUp: Variants = {
   hidden: { opacity: 0, y: 40 },
   visible: (i: number) => ({
     opacity: 1,
@@ -15,7 +15,7 @@ const fadeInUp = {
   }),
 };
 
-const lineGrow = {
+const lineGrow: Variants = {
   hidden: { scaleY: 0 },
   visible: {
     scaleY: 1,
@@ -23,7 +23,7 @@ const lineGrow = {
   },
 };
 
-const dotPop = {
+const dotPop: Variants = {
   hidden: { scale: 0, opacity: 0 },
   visible: (i: number) => ({
     scale: 1,

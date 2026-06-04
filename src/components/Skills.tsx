@@ -1,5 +1,5 @@
 import React from 'react';
-import { motion } from 'framer-motion';
+import { motion, Variants } from 'framer-motion';
 
 interface SkillCategory {
   icon: string;
@@ -35,7 +35,7 @@ const skillCategories: SkillCategory[] = [
   },
 ];
 
-const containerVariants = {
+const containerVariants: Variants = {
   hidden: {},
   visible: {
     transition: {
@@ -44,7 +44,7 @@ const containerVariants = {
   },
 };
 
-const cardVariants = {
+const cardVariants: Variants = {
   hidden: { opacity: 0, y: 40 },
   visible: {
     opacity: 1,
@@ -53,7 +53,7 @@ const cardVariants = {
   },
 };
 
-const pillContainerVariants = {
+const pillContainerVariants: Variants = {
   hidden: {},
   visible: {
     transition: {
@@ -63,7 +63,7 @@ const pillContainerVariants = {
   },
 };
 
-const pillVariants = {
+const pillVariants: Variants = {
   hidden: { opacity: 0, scale: 0.7 },
   visible: {
     opacity: 1,
