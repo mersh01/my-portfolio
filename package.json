@@ -9,7 +9,11 @@
     "build": "tsc && vite build",
     "preview": "vite preview"
   },
-  "keywords": ["portfolio", "full-stack", "developer"],
+  "keywords": [
+    "portfolio",
+    "full-stack",
+    "developer"
+  ],
   "author": "Meraol Feye",
   "license": "ISC",
   "dependencies": {

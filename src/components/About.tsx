@@ -75,7 +75,7 @@ const About: React.FC = () => {
             viewport={{ once: true, amount: 0.3 }}
             custom={1}
           >
-            I am a Full-Stack Software Engineer with a passion for building
+            I am a Full-Stack Developer with a passion for building
             scalable, impactful digital solutions. With a solid foundation in
             Electrical and Computer Engineering from Addis Ababa Science and
             Technology University (BSc, 2020-2025; MSc, 2025-Present), I bridge the gap between complex backend
@@ -107,7 +107,7 @@ const About: React.FC = () => {
             custom={3}
           >
             Beyond web development, my expertise extends into Machine Learning,
-            Computer Vision, IoT systems, and embedded programming—enabling me
+            Computer Vision, IoT systems, and embedded programming enabling me
             to bring a holistic, innovative approach to every challenge I tackle.
           </motion.p>
 

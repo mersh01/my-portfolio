@@ -130,12 +130,11 @@ const Navbar: React.FC = () => {
 
         {/* Download CV Button (Desktop) */}
         <a
-          href="/cv.html"
-          target="_blank"
-          rel="noopener noreferrer"
+          href="/meraol-updated-cv.pdf"
+          download="Meraol_Updated_CV.pdf"
           className="btn-primary navbar__cv-btn"
         >
-          View CV
+          Download CV
         </a>
 
         {/* Hamburger Toggle */}
@@ -195,8 +194,8 @@ const Navbar: React.FC = () => {
                 }}
                 transition={{ duration: 0.3 }}
               >
-                <a href="/cv.html" target="_blank" rel="noopener noreferrer" className="btn-primary navbar__mobile-cv-btn">
-                  View CV
+                <a href="/meraol-updated-cv.pdf" download="Meraol_Updated_CV.pdf" className="btn-primary navbar__mobile-cv-btn">
+                  Download CV
                 </a>
               </motion.li>
             </motion.ul>
