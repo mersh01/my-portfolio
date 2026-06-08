@@ -55,7 +55,7 @@ const About: React.FC = () => {
         >
           <img 
             src="/profile.jpg" 
-            alt="Meraol Feye" 
+            alt="Maraol Feye" 
             className="about__photo-image"
             onError={(e) => {
               // Fallback to github avatar if local profile.jpg is missing

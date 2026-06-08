@@ -200,7 +200,7 @@ const Hero: React.FC = () => {
 
         {/* Name */}
         <motion.h1 className="hero__name" variants={itemVariants}>
-          <span className="gradient-text">Meraol Feye</span>
+          <span className="gradient-text">Maraol Feye</span>
         </motion.h1>
 
         {/* Typing Role */}

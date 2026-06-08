@@ -113,10 +113,10 @@ const Footer: React.FC = () => {
         {/* Bottom bar */}
         <div className="footer__bottom">
           <p className="footer__copyright">
-            &copy; 2026 Meraol Feye. All rights reserved.
+            &copy; 2026 Maraol Feye. All rights reserved.
           </p>
           <p className="footer__credit">
-            Designed &amp; Built by Meraol Feye
+            Designed &amp; Built by Maraol Feye
           </p>
         </div>
       </div>

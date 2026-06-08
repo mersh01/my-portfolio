@@ -23,7 +23,7 @@ const achievements = [
     icon: '📡',
     title: 'IoT & Embedded Systems',
     description:
-      'Designed and implemented IoT-based smart management systems using ESP32 microcontrollers, sensors, and full-stack web/mobile dashboards.',
+      'Designed and implemented IoT-based smart water management systems using ESP32 microcontrollers, sensors, and full-stack web/mobile dashboards.',
   },
   {
     icon: '🎓',

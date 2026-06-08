@@ -3,7 +3,7 @@ import { motion, Variants } from 'framer-motion';
 const testimonials = [
   {
     quote:
-      "Meraol's ability to architect and deliver complex systems is remarkable. His work on our digital platform transformed how we serve citizens.",
+      "Maraol's ability to architect and deliver complex systems is remarkable. His work on our digital platform transformed how we serve citizens.",
     name: 'Team Lead',
     title: 'Ethiopian AI Institute',
     accentColor: '#6366f1',
@@ -17,7 +17,7 @@ const testimonials = [
   },
   {
     quote:
-      'Working with Meraol on the IoT project was a great experience. He seamlessly integrated hardware and software into a cohesive, reliable solution.',
+      'Working with Maraol on the IoT project was a great experience. He seamlessly integrated hardware and software into a cohesive, reliable solution.',
     name: 'Senior Engineer',
     title: 'Technology Partner',
     accentColor: '#8b5cf6',
