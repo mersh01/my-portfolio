@@ -38,45 +38,46 @@ const dotPop: Variants = {
 
 const experienceData = [
   {
-    company: 'Ethiopian Artificial Intelligence Institute',
-    role: 'Full-Stack Developer',
-    period: '2024 — Present',
-    location: 'Addis Ababa, Ethiopia',
+    company: 'Ethiopian Artificial Intelligence Institute (EAII)',
+    role: 'Full-Stack Developer & QA Supervisor',
+    period: 'July 2025 — Present',
+    location: 'Addis Ababa (On-site)',
     bullets: [
-      'Develop high-level national software systems serving thousands of users across government agencies',
-      'Build scalable web applications using Next.js, React, Node.js, and TypeScript',
-      'Design backend architectures, REST APIs, and implement config-driven systems',
-      'Lead digital transformation initiatives and customize open-source e-government platforms (DIGIT)',
+      'Develop and maintain web platforms with React/Next.js, Node.js/Express, Python/Django, and relational and NoSQL databases',
+      'Contribute to MESOB national digital platforms (Complaint and Feedback Management): frontend, backend, database design, API integration, and deployment support',
+      'Customize the open-source DIGIT Public Grievance Redressal (PGR) microservice for Ethiopian complaint-handling workflows',
+      'Lead quality assurance: organize testing, validate features and workflows, investigate defects, and work with developers to improve release quality',
+      'Fix bugs, improve performance, and troubleshoot production issues in enterprise applications, including MESOB HRMS',
+      'Build, package, and support containerized deployments with Docker',
     ],
-    tags: ['Next.js', 'React', 'Node.js', 'TypeScript', 'PostgreSQL', 'Docker'],
+    tags: ['React', 'Next.js', 'Node.js', 'Django', 'PostgreSQL', 'MongoDB', 'Docker', 'QA'],
   },
   {
-    company: 'Freelance & Remote',
-    role: 'Full-Stack Software Engineer',
-    period: '2023 — Present',
+    company: 'Freelance',
+    role: 'Independent Application Developer',
+    period: 'November 2024 — Present',
     location: 'Remote',
     bullets: [
-      'Delivered custom web and mobile applications for international and local clients',
-      'Managed full project lifecycles from requirement gathering to deployment and maintenance',
-      'Developed specialized management dashboards, and optimized system performance',
-      'Successfully balanced professional software development alongside rigorous academic studies',
+      'Designed and developed a Flutter delivery and ordering app with separate experiences for customers, administrators, delivery personnel, and restaurant owners',
+      'Implemented authentication, data management, API integration, and cloud storage for Android and iOS',
+      'Built and contributed to business software, including ERP and smart water management concepts',
     ],
-    tags: ['React', 'Flutter', 'Express.js', 'MongoDB', 'Tailwind CSS'],
+    tags: ['Flutter', 'Dart', 'Node.js', 'REST APIs', 'Cloud Storage', 'ERP'],
   }
 ];
 
 const educationData = [
   {
-    institution: 'Addis Ababa Science and Technology University',
-    degree: 'M.Sc. in Computer Engineering',
-    period: '2025 — Present',
+    institution: 'Addis Ababa Science and Technology University (AASTU)',
+    degree: 'MSc, Computer Engineering',
+    period: 'Completed',
     cgpa: '',
   },
   {
-    institution: 'Addis Ababa Science and Technology University',
-    degree: 'B.Sc. in Electrical and Computer Engineering',
+    institution: 'Addis Ababa Science and Technology University (AASTU)',
+    degree: 'BSc, Electrical and Computer Engineering',
     period: '2020 — 2025',
-    cgpa: '3.71/4.0',
+    cgpa: '3.71/4.00',
   }
 ];
 

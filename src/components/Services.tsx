@@ -5,37 +5,37 @@ const services = [
     icon: '⚡',
     title: 'Full-Stack Web Development',
     description:
-      'End-to-end web application development using modern frameworks like React, Next.js, and Node.js. From concept to deployment, I build scalable, performant solutions.',
+      'End-to-end web platforms built with React, Next.js, Node.js/Express, Python/Django, Java/Spring Boot, PostgreSQL, MongoDB, and Docker.',
+  },
+  {
+    icon: '✅',
+    title: 'Quality Assurance & Testing',
+    description:
+      'Test planning, functional and regression testing, API validation, defect tracking, and release-quality workflows for enterprise applications.',
   },
   {
     icon: '🏗️',
-    title: 'System Architecture & Design',
+    title: 'System Architecture & APIs',
     description:
-      'Designing robust, scalable backend architectures including REST APIs, microservices, and config-driven systems that adapt to evolving business requirements.',
+      'Designing REST APIs, microservices, system integrations, SQL/NoSQL data models, and fine-grained authentication (RBAC & ABAC).',
   },
   {
     icon: '📱',
     title: 'Mobile App Development',
     description:
-      'Cross-platform mobile applications built with Flutter, featuring intuitive UIs, real-time data synchronization, and seamless backend integration.',
+      'Cross-platform Android and iOS applications built with Flutter and Dart, featuring multi-role experiences, API integration, and cloud storage.',
   },
   {
     icon: '🤖',
-    title: 'AI & Machine Learning Solutions',
+    title: 'AI & Computer Vision',
     description:
-      'Custom machine learning models, computer vision systems, and intelligent automation solutions to help businesses leverage the power of AI.',
+      'Machine learning, deep learning, object detection, and data annotation/quality review—backed by Master’s research in small-object detection.',
   },
   {
     icon: '🌐',
-    title: 'Digital Transformation',
+    title: 'Digital Transformation & ERP',
     description:
-      'Helping organizations modernize their digital infrastructure through custom platforms, e-government solutions, and workflow automation.',
-  },
-  {
-    icon: '📡',
-    title: 'IoT & Embedded Systems',
-    description:
-      'Smart IoT solutions combining hardware sensors, microcontrollers, and full-stack dashboards for monitoring, automation, and data analysis.',
+      'Customizing open-source e-government platforms (DIGIT PGR) and designing configurable ERP and business operations software.',
   },
 ];
 

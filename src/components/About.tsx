@@ -24,10 +24,10 @@ const scaleIn: Variants = {
 };
 
 const stats = [
-  { value: '3+', label: 'Years Experience' },
-  { value: '7+', label: 'Projects Completed' },
-  { value: '1000+', label: 'Users Served' },
-  { value: '3.71', label: 'CGPA' },
+  { value: '2+', label: 'Years Experience' },
+  { value: '8+', label: 'Projects Built' },
+  { value: '45K', label: 'X-Ray Research Images' },
+  { value: '3.71', label: 'BSc CGPA' },
 ];
 
 const About: React.FC = () => {
@@ -75,11 +75,10 @@ const About: React.FC = () => {
             viewport={{ once: true, amount: 0.3 }}
             custom={1}
           >
-            I am a Full-Stack Developer with a passion for building
-            scalable, impactful digital solutions. With a solid foundation in
-            Electrical and Computer Engineering from Addis Ababa Science and
-            Technology University (BSc, 2020-2025; MSc, 2025-Present), I bridge the gap between complex backend
-            architectures and intuitive, modern frontend experiences.
+            I am a Full-Stack Software Developer, QA Supervisor, and AI Engineer
+            based in Addis Ababa, Ethiopia. I hold an MSc in Computer Engineering
+            (Completed) and a BSc in Electrical and Computer Engineering (2020–2025,
+            CGPA 3.71/4.00) from Addis Ababa Science and Technology University (AASTU).
           </motion.p>
 
           <motion.p
@@ -90,12 +89,12 @@ const About: React.FC = () => {
             viewport={{ once: true, amount: 0.3 }}
             custom={2}
           >
-            Currently working at the Ethiopian Artificial Intelligence
-            Institute and taking on freelance/remote projects alongside my
-            MSc studies, I drive digital transformation initiatives. My work spans
-            from designing REST APIs and microservice architectures to crafting
-            pixel-perfect user interfaces, delivering systems that serve thousands
-            of users.
+            At the Ethiopian Artificial Intelligence Institute (EAII), I build and
+            maintain national-scale digital platforms—including MESOB Complaint
+            and Feedback Management, MESOB HRMS, and customized DIGIT Public
+            Grievance Redressal (PGR) microservices—using React, Next.js, Node.js,
+            Python/Django, Java/Spring Boot, PostgreSQL, MongoDB, and Docker, while
+            leading quality assurance across releases.
           </motion.p>
 
           <motion.p
@@ -106,9 +105,14 @@ const About: React.FC = () => {
             viewport={{ once: true, amount: 0.3 }}
             custom={3}
           >
-            Beyond web development, my expertise extends into Machine Learning,
-            Computer Vision, IoT systems, and embedded programming enabling me
-            to bring a holistic, innovative approach to every challenge I tackle.
+            My Master&rsquo;s research, <em>&ldquo;Enhancing Small Object Detection
+            for Security X-Ray Scanning,&rdquo;</em> explored deep-learning detection
+            of small, difficult objects using the HiXray dataset (~45,000 images,
+            eight classes). Outside work, I build cross-platform Flutter apps and
+            business software such as AquaSense, a configurable smart-water ERP.
+            <br />
+            <strong style={{ color: '#e4e4e7' }}>Languages:</strong> English (Fluent)
+            &middot; Afaan Oromoo (Native) &middot; Amharic (Native)
           </motion.p>
 
           {/* Quick Stats */}

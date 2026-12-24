@@ -22,12 +22,41 @@ const gradientMap: Record<string, string> = {
 
 const projects: Project[] = [
   {
-    title: 'Complaint & Feedback Management System',
+    title: 'Small Object Detection for Security X-Ray Scanning',
     description:
-      'A comprehensive platform developed for Mesob One Stop Center to handle citizen complaints and feedback. Features workflow automation, real-time reporting, and advanced analytics dashboards.',
+      "Master's research focused on deep-learning detection of small, difficult objects in security X-ray imagery using the HiXray dataset (~45,000 images, eight classes). Evaluated using small-object recall, small-object mAP, and overall detection performance.",
+    tags: ['Deep Learning', 'Computer Vision', 'Object Detection', 'HiXray'],
+    gradient: 'indigo-blue',
+  },
+  {
+    title: 'AquaSense – Smart Water Management ERP',
+    description:
+      'A configurable smart-water ERP platform (personal project) exploring customers, meters and devices, billing, payments, inventory, maintenance, and service operations.',
+    tags: ['ERP', 'Full-Stack', 'PostgreSQL', 'REST APIs'],
+    gradient: 'green-cyan',
+  },
+  {
+    title: 'MESOB Complaint & Feedback Management',
+    description:
+      'Contributed to MESOB national digital platforms handling citizen complaints and feedback—covering frontend, backend, database design, API integration, and deployment support.',
     tags: ['Next.js', 'Node.js', 'PostgreSQL', 'REST API'],
     gradient: 'blue-purple',
     github: 'https://github.com/mersh01/Citizen-Complaint-Resolution-System',
+  },
+  {
+    title: 'DIGIT Public Grievance Redressal (PGR)',
+    description:
+      'Customized the open-source DIGIT Public Grievance Redressal (PGR) microservice for Ethiopian complaint-handling workflows, with containerized Docker deployments.',
+    tags: ['Java', 'Spring Boot', 'PostgreSQL', 'Docker'],
+    gradient: 'cyan-blue',
+    github: 'https://github.com/mersh01/Digit',
+  },
+  {
+    title: 'Multi-Role Delivery & Ordering App',
+    description:
+      'A cross-platform Flutter delivery and ordering app for Android and iOS with separate experiences for customers, administrators, delivery personnel, and restaurant owners, including authentication, API integration, and cloud storage.',
+    tags: ['Flutter', 'Dart', 'Node.js', 'REST API'],
+    gradient: 'orange-red',
   },
   {
     title: 'Unified Government Platform',
@@ -38,41 +67,12 @@ const projects: Project[] = [
     github: 'https://github.com/mersh01/unified',
   },
   {
-    title: 'Digital Government Solutions (DIGIT)',
-    description:
-      'Customized and extended the DIGIT eGovernance platform to meet local requirements. Enhanced usability, added new modules, and optimized performance for Ethiopian government services.',
-    tags: ['Java', 'React', 'PostgreSQL', 'Docker'],
-    gradient: 'cyan-blue',
-    github: 'https://github.com/mersh01/Digit',
-  },
-  {
-    title: 'Smart Water Management System',
-    description:
-      'An IoT-based smart water management solution using ESP32 microcontrollers, turbidity sensors, flow rate sensors, and solenoid valves. Includes a Flutter mobile app and MERN stack admin dashboard.',
-    tags: ['Flutter', 'MERN Stack', 'ESP32', 'IoT'],
-    gradient: 'green-cyan',
-  },
-  {
-    title: 'Delivery Platform',
-    description:
-      'A multi-role delivery system supporting customers, restaurants, delivery workers, and administrators. Features real-time order tracking, route optimization, and comprehensive admin controls.',
-    tags: ['Flutter', 'Node.js', 'MongoDB', 'REST API'],
-    gradient: 'orange-red',
-  },
-  {
     title: 'Meal Share Platform',
     description:
       'A full-stack application designed to connect users for meal sharing and food waste reduction. Includes frontend tracking interfaces, backend REST APIs, and user authentication.',
     tags: ['React', 'Node.js', 'MongoDB', 'Express'],
     gradient: 'pink-purple',
     github: 'https://github.com/mersh01/meal-share-tracker-frontend',
-  },
-  {
-    title: 'Vehicle Counting System',
-    description:
-      'An intelligent traffic analysis solution using Convolutional Neural Networks and OpenCV for real-time vehicle detection and counting from video feeds.',
-    tags: ['Python', 'CNN', 'OpenCV', 'Deep Learning'],
-    gradient: 'indigo-blue',
   },
   {
     title: 'Chess Tournament System',
@@ -152,8 +152,8 @@ const Projects: React.FC = () => {
         viewport={{ once: true, margin: '-60px' }}
         transition={{ duration: 0.5, delay: 0.15 }}
       >
-        A selection of projects that showcase my expertise in full-stack
-        development, AI, and IoT
+        Selected work spanning national-scale platforms, deep-learning research,
+        ERP concepts, and cross-platform mobile apps
       </motion.p>
 
       <motion.div

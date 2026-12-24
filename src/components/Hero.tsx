@@ -3,10 +3,10 @@ import { motion, Variants } from 'framer-motion'
 
 /* ─── Typing Roles ─── */
 const roles = [
-  'Full-Stack Developer',
-  'Software Engineer',
-  'Digital Solutions Architect',
-  'AI & IoT Enthusiast',
+  'Full-Stack Software Developer',
+  'QA Supervisor',
+  'AI Engineer',
+  'Mobile & Systems Developer',
 ]
 
 /* ─── Animation Variants ─── */
@@ -213,8 +213,9 @@ const Hero: React.FC = () => {
 
         {/* Tagline */}
         <motion.p className="hero__tagline" variants={itemVariants}>
-          Building national-scale digital platforms and AI-powered solutions at
-          the Ethiopian Artificial Intelligence Institute.
+          Full-stack developer and QA supervisor building national-scale digital
+          services at the Ethiopian Artificial Intelligence Institute (EAII).
+          MSc in Computer Engineering focused on deep learning and computer vision.
         </motion.p>
 
         {/* CTA Buttons */}

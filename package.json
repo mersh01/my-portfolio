@@ -2,7 +2,7 @@
   "name": "meraol-feye-portfolio",
   "private": true,
   "version": "1.0.0",
-  "description": "Meraol Feye - Full-Stack Software Engineer Portfolio",
+  "description": "Maraol Feye - Full-Stack Software Developer, QA Supervisor & AI Engineer Portfolio",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -14,7 +14,7 @@
     "full-stack",
     "developer"
   ],
-  "author": "Meraol Feye",
+  "author": "Maraol Feye",
   "license": "ISC",
   "dependencies": {
     "framer-motion": "^12.12.1",

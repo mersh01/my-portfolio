@@ -2,40 +2,40 @@ import { motion, Variants } from 'framer-motion';
 
 const achievements = [
   {
-    icon: '🌍',
-    title: 'Huawei Seeds for the Future',
+    icon: '🎓',
+    title: 'MSc & Academic Excellence',
     description:
-      "Selected as a participant in Huawei's prestigious global ICT talent program, gaining exposure to cutting-edge technologies and international collaboration.",
+      'Completed an MSc in Computer Engineering and graduated with a 3.71/4.00 CGPA in BSc Electrical and Computer Engineering (2020–2025) from AASTU.',
+  },
+  {
+    icon: '🔬',
+    title: 'Security X-Ray AI Research',
+    description:
+      'Conducted Master’s research on “Enhancing Small Object Detection for Security X-Ray Scanning” using the HiXray dataset (~45,000 images, eight classes).',
   },
   {
     icon: '🏛️',
-    title: 'National-Scale Software Systems',
+    title: 'National-Scale Digital Services',
     description:
-      "Developed and deployed government digital platforms serving thousands of users across Ethiopia, driving the nation's digital transformation initiatives.",
+      'Contributing to MESOB national digital platforms—including Complaint and Feedback Management and MESOB HRMS—at the Ethiopian AI Institute (EAII).',
   },
   {
-    icon: '🤖',
-    title: 'AI & Machine Learning',
+    icon: '✅',
+    title: 'Quality Assurance Leadership',
     description:
-      'Built computer vision and machine learning solutions including vehicle counting systems and image classification models using CNNs, KNN, and SVM.',
+      'Supervising QA efforts: organizing test plans, validating workflows and APIs, investigating defects, and partnering with developers to elevate release quality.',
   },
   {
-    icon: '📡',
-    title: 'IoT & Embedded Systems',
+    icon: '🌍',
+    title: 'Huawei Seeds for the Future',
     description:
-      'Designed and implemented IoT-based smart water management systems using ESP32 microcontrollers, sensors, and full-stack web/mobile dashboards.',
-  },
-  {
-    icon: '🎓',
-    title: 'Academic Excellence',
-    description:
-      'Graduated with a 3.71/4.0 CGPA in Electrical and Computer Engineering from Addis Ababa Science and Technology University.',
+      "Selected as a participant in Huawei's global ICT talent program, gaining exposure to cutting-edge technologies and international collaboration.",
   },
   {
     icon: '💻',
-    title: 'Open Source Contributions',
+    title: 'Open Source Customization',
     description:
-      'Customized and extended the DIGIT open-source e-governance platform, contributing to digital government solutions for local requirements.',
+      'Customized the open-source DIGIT Public Grievance Redressal (PGR) microservice for Ethiopian complaint-handling workflows.',
   },
 ];
 

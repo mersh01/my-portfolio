@@ -11,27 +11,42 @@ const skillCategories: SkillCategory[] = [
   {
     icon: '🎨',
     title: 'Frontend',
-    skills: ['Next.js', 'React.js', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Flutter'],
+    skills: ['React.js', 'Next.js', 'JavaScript', 'TypeScript', 'HTML', 'CSS'],
   },
   {
     icon: '⚙️',
     title: 'Backend',
-    skills: ['Node.js', 'Express.js', 'Python', 'PHP', 'Java'],
+    skills: ['Node.js', 'Express.js', 'Python', 'Django', 'Java', 'Spring Boot', 'PHP/Laravel'],
+  },
+  {
+    icon: '📱',
+    title: 'Mobile',
+    skills: ['Flutter', 'Dart'],
   },
   {
     icon: '🗄️',
     title: 'Databases',
-    skills: ['PostgreSQL', 'MySQL', 'MongoDB', 'Redis'],
+    skills: ['PostgreSQL', 'MongoDB', 'SQL/NoSQL Data Modelling'],
+  },
+  {
+    icon: '🏗️',
+    title: 'Architecture',
+    skills: ['REST APIs', 'Microservices', 'System Integration', 'Authentication', 'RBAC', 'ABAC'],
   },
   {
     icon: '🚀',
-    title: 'DevOps & Tools',
-    skills: ['Docker', 'Git', 'Linux'],
+    title: 'DevOps',
+    skills: ['Docker', 'Git', 'GitHub', 'Containerized Deployment', 'Production Troubleshooting'],
   },
   {
     icon: '🧠',
-    title: 'Other',
-    skills: ['Machine Learning', 'Computer Vision', 'Networking', 'Embedded Systems', 'IoT'],
+    title: 'AI & Computer Vision',
+    skills: ['Machine Learning', 'Deep Learning', 'Computer Vision', 'Object Detection', 'Data Annotation & Quality Review'],
+  },
+  {
+    icon: '✅',
+    title: 'Quality Assurance (QA)',
+    skills: ['Test Planning', 'Functional & Regression Testing', 'Defect Tracking', 'API Validation'],
   },
 ];
 
