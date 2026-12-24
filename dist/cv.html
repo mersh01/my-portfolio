@@ -5,224 +5,307 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Maraol Feye - Curriculum Vitae</title>
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
 
     body {
-      font-family: 'Inter', sans-serif;
-      line-height: 1.6;
-      color: #333;
-      max-width: 800px;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.55;
+      color: #1e293b;
+      margin: 0;
+      padding: 0;
+      background: #f1f5f9;
+    }
+
+    .page {
+      width: 210mm;
+      min-height: 297mm;
       margin: 0 auto;
-      padding: 40px;
-      background: #fff;
+      background: #ffffff;
+      page-break-after: always;
+      position: relative;
     }
 
-    h1 {
-      font-size: 2.5rem;
-      margin: 0 0 5px 0;
-      color: #111;
+    .page:last-child {
+      page-break-after: auto;
     }
 
-    .title {
-      font-size: 1.15rem;
-      color: #0d9488;
+    .header {
+      background: #102542;
+      color: #ffffff;
+      padding: 40px 48px 34px;
+    }
+
+    .header h1 {
+      font-size: 2.35rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      margin: 0 0 8px;
+      color: #ffffff;
+    }
+
+    .header .role {
+      font-size: 1.02rem;
       font-weight: 600;
-      margin-bottom: 15px;
+      color: #5eead4;
+      margin: 0 0 16px;
     }
 
-    .contact-info {
-      font-size: 0.92rem;
-      color: #555;
-      margin-bottom: 30px;
-      border-bottom: 2px solid #f0f0f0;
-      padding-bottom: 20px;
+    .header .contact {
+      font-size: 0.86rem;
+      color: #e2e8f0;
+      line-height: 1.7;
     }
 
-    .contact-info a {
-      color: #555;
+    .header .contact a {
+      color: #e2e8f0;
       text-decoration: none;
     }
 
-    h2 {
-      font-size: 1.1rem;
-      letter-spacing: 0.06em;
-      color: #0f766e;
-      border-bottom: 1px solid #e5e7eb;
-      padding-bottom: 6px;
-      margin-top: 28px;
-      margin-bottom: 14px;
+    .page-body {
+      padding: 34px 48px 40px;
     }
 
-    .experience-item, .education-item {
+    .page-header-mini {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: #0e7490;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+
+    h2 {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: #0e7490;
+      text-transform: uppercase;
+      border-bottom: 1.5px solid #cbd5e1;
+      padding-bottom: 6px;
+      margin: 24px 0 14px;
+    }
+
+    h2:first-child {
+      margin-top: 0;
+    }
+
+    p {
+      font-size: 0.91rem;
+      margin: 0 0 10px;
+      color: #334155;
+    }
+
+    .entry {
       margin-bottom: 20px;
     }
 
-    .item-header {
+    .entry-top {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      margin-bottom: 4px;
+      gap: 12px;
     }
 
-    .item-title {
+    .entry-title {
+      font-size: 0.98rem;
       font-weight: 700;
-      font-size: 1.02rem;
-      color: #111;
+      color: #0f172a;
     }
 
-    .item-subtitle {
+    .entry-date {
+      font-size: 0.84rem;
+      color: #64748b;
+      white-space: nowrap;
+    }
+
+    .entry-org {
+      font-size: 0.88rem;
       font-weight: 600;
-      color: #0d9488;
-      font-size: 0.93rem;
-      margin-bottom: 6px;
-    }
-
-    .item-date {
-      color: #666;
-      font-size: 0.9rem;
+      color: #0e7490;
+      margin: 2px 0 8px;
     }
 
     ul {
       margin: 0;
-      padding-left: 20px;
+      padding-left: 18px;
     }
 
     li {
-      margin-bottom: 5px;
-      font-size: 0.94rem;
+      font-size: 0.9rem;
+      color: #334155;
+      margin-bottom: 6px;
+      line-height: 1.5;
     }
 
-    .skills-grid {
+    .skills-table {
       display: grid;
-      grid-template-columns: 140px 1fr;
-      gap: 10px 16px;
-      font-size: 0.94rem;
+      grid-template-columns: 125px 1fr;
+      row-gap: 12px;
+      column-gap: 16px;
+      font-size: 0.9rem;
     }
 
-    .skill-category {
+    .skills-label {
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .skills-value {
+      color: #334155;
+    }
+
+    .languages {
+      font-size: 0.91rem;
+      color: #334155;
+    }
+
+    .print-btn {
+      position: fixed;
+      top: 16px;
+      right: 16px;
+      background: #0e7490;
+      color: #fff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 6px;
+      cursor: pointer;
       font-weight: 600;
-      color: #111;
+      z-index: 100;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
     }
 
     @media print {
       body {
-        padding: 0;
+        background: #fff;
+      }
+      .page {
+        margin: 0;
+        box-shadow: none;
       }
       .no-print {
         display: none;
       }
-    }
-
-    .print-btn {
-      background: #0f766e;
-      color: white;
-      border: none;
-      padding: 10px 20px;
-      border-radius: 6px;
-      cursor: pointer;
-      font-weight: 600;
-      margin-bottom: 20px;
     }
   </style>
 </head>
 <body>
   <button class="no-print print-btn" onclick="window.print()">Save as PDF</button>
 
-  <h1>MARAOL FEYE</h1>
-  <div class="title">Full-Stack Software Developer | QA Supervisor | AI Engineer</div>
-
-  <div class="contact-info">
-    Addis Ababa, Ethiopia | +251 983 604 502 | meraolfeye6@gmail.com<br>
-    Portfolio: <a href="https://my-portfolio-inky-seven-77.vercel.app">my-portfolio-inky-seven-77.vercel.app</a> |
-    GitHub: <a href="https://github.com/mersh01">github.com/mersh01</a>
-  </div>
-
-  <h2>PROFILE</h2>
-  <p style="font-size: 0.94rem;">Full-stack developer and QA supervisor building national-scale digital services at the Ethiopian Artificial Intelligence Institute (EAII). Experienced with React, Next.js, Node.js, Python/Django, Java/Spring Boot, Flutter, PostgreSQL, MongoDB, Docker, REST APIs and microservices. MSc in Computer Engineering with research in deep learning, computer vision and small-object detection for security X-ray imagery.</p>
-
-  <h2>EXPERIENCE</h2>
-
-  <div class="experience-item">
-    <div class="item-header">
-      <span class="item-title">Full-Stack Developer &amp; QA Supervisor</span>
-      <span class="item-date">July 2025 – Present</span>
+  <!-- PAGE 1 -->
+  <div class="page">
+    <div class="header">
+      <h1>MARAOL FEYE</h1>
+      <div class="role">Full-Stack Software Developer | QA Supervisor | AI Engineer</div>
+      <div class="contact">
+        Addis Ababa, Ethiopia &nbsp;|&nbsp; +251 983 604 502 &nbsp;|&nbsp; <a href="mailto:meraolfeye6@gmail.com">meraolfeye6@gmail.com</a><br>
+        Portfolio: <a href="https://my-portfolio-inky-seven-77.vercel.app">my-portfolio-inky-seven-77.vercel.app</a> &nbsp;|&nbsp; GitHub: <a href="https://github.com/mersh01">github.com/mersh01</a>
+      </div>
     </div>
-    <div class="item-subtitle">Ethiopian Artificial Intelligence Institute (EAII), Addis Ababa (On-site)</div>
-    <ul>
-      <li>Develop and maintain web platforms with React/Next.js, Node.js/Express, Python/Django, and relational and NoSQL databases.</li>
-      <li>Contribute to MESOB national digital platforms (Complaint and Feedback Management): frontend, backend, database design, API integration and deployment support.</li>
-      <li>Customize the open-source DIGIT Public Grievance Redressal (PGR) microservice for Ethiopian complaint-handling workflows.</li>
-      <li>Lead quality assurance: organize testing, validate features and workflows, investigate defects and work with developers to improve release quality.</li>
-      <li>Fix bugs, improve performance and troubleshoot production issues in enterprise applications, including MESOB HRMS.</li>
-      <li>Build, package and support containerized deployments with Docker.</li>
-    </ul>
-  </div>
 
-  <div class="experience-item">
-    <div class="item-header">
-      <span class="item-title">Independent Application Developer</span>
-      <span class="item-date">November 2024 – Present</span>
+    <div class="page-body">
+      <h2>Profile</h2>
+      <p>Full-stack developer and QA supervisor building national-scale digital services at the Ethiopian Artificial Intelligence Institute (EAII). Experienced with React, Next.js, Node.js, Python/Django, Java/Spring Boot, Flutter, PostgreSQL, MongoDB, Docker, REST APIs and microservices. MSc in Computer Engineering with research in deep learning, computer vision and small-object detection for security X-ray imagery.</p>
+
+      <h2>Experience</h2>
+
+      <div class="entry">
+        <div class="entry-top">
+          <div class="entry-title">Full-Stack Developer &amp; QA Supervisor</div>
+          <div class="entry-date">July 2025 – Present</div>
+        </div>
+        <div class="entry-org">Ethiopian Artificial Intelligence Institute (EAII), Addis Ababa (On-site)</div>
+        <ul>
+          <li>Develop and maintain web platforms with React/Next.js, Node.js/Express, Python/Django, and relational and NoSQL databases.</li>
+          <li>Contribute to MESOB national digital platforms (Complaint and Feedback Management): frontend, backend, database design, API integration and deployment support.</li>
+          <li>Customize the open-source DIGIT Public Grievance Redressal (PGR) microservice for Ethiopian complaint-handling workflows.</li>
+          <li>Lead quality assurance: organize testing, validate features and workflows, investigate defects and work with developers to improve release quality.</li>
+          <li>Fix bugs, improve performance and troubleshoot production issues in enterprise applications, including MESOB HRMS.</li>
+          <li>Build, package and support containerized deployments with Docker.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-top">
+          <div class="entry-title">Independent Application Developer</div>
+          <div class="entry-date">November 2024 – Present</div>
+        </div>
+        <div class="entry-org">Freelance (Remote)</div>
+        <ul>
+          <li>Designed and developed a Flutter delivery and ordering app with separate experiences for customers, administrators, delivery personnel and restaurant owners.</li>
+          <li>Implemented authentication, data management, API integration and cloud storage for Android and iOS.</li>
+          <li>Built and contributed to business software, including ERP and smart water management concepts.</li>
+        </ul>
+      </div>
     </div>
-    <div class="item-subtitle">Freelance (Remote)</div>
-    <ul>
-      <li>Designed and developed a Flutter delivery and ordering app with separate experiences for customers, administrators, delivery personnel and restaurant owners.</li>
-      <li>Implemented authentication, data management, API integration and cloud storage for Android and iOS.</li>
-      <li>Built and contributed to business software, including ERP and smart water management concepts.</li>
-    </ul>
   </div>
 
-  <h2>SELECTED PROJECT</h2>
-  <p style="font-size: 0.94rem;"><strong>AquaSense – Smart Water Management</strong> (personal project): a configurable smart-water ERP platform exploring customers, meters and devices, billing, payments, inventory, maintenance and service operations.</p>
+  <!-- PAGE 2 -->
+  <div class="page">
+    <div class="page-body">
+      <div class="page-header-mini">MARAOL FEYE &middot; CURRICULUM VITAE</div>
 
-  <h2>SKILLS</h2>
-  <div class="skills-grid">
-    <div class="skill-category">Frontend</div>
-    <div>React.js, Next.js, JavaScript, TypeScript, HTML, CSS</div>
+      <h2>Selected Project</h2>
+      <p><strong>AquaSense – Smart Water Management</strong> (personal project): a configurable smart-water ERP platform exploring customers, meters and devices, billing, payments, inventory, maintenance and service operations.</p>
 
-    <div class="skill-category">Backend</div>
-    <div>Node.js, Express.js, Python, Django, Java, Spring Boot, PHP/Laravel</div>
+      <h2>Skills</h2>
+      <div class="skills-table">
+        <div class="skills-label">Frontend</div>
+        <div class="skills-value">React.js, Next.js, JavaScript, TypeScript, HTML, CSS</div>
 
-    <div class="skill-category">Mobile</div>
-    <div>Flutter, Dart</div>
+        <div class="skills-label">Backend</div>
+        <div class="skills-value">Node.js, Express.js, Python, Django, Java, Spring Boot, PHP/Laravel</div>
 
-    <div class="skill-category">Databases</div>
-    <div>PostgreSQL, MongoDB, SQL/NoSQL data modelling</div>
+        <div class="skills-label">Mobile</div>
+        <div class="skills-value">Flutter, Dart</div>
 
-    <div class="skill-category">Architecture</div>
-    <div>REST APIs, microservices, system integration, authentication, RBAC, ABAC</div>
+        <div class="skills-label">Databases</div>
+        <div class="skills-value">PostgreSQL, MongoDB, SQL/NoSQL data modelling</div>
 
-    <div class="skill-category">DevOps</div>
-    <div>Docker, Git, GitHub, containerized deployment, production troubleshooting</div>
+        <div class="skills-label">Architecture</div>
+        <div class="skills-value">REST APIs, microservices, system integration, authentication, RBAC, ABAC</div>
 
-    <div class="skill-category">AI</div>
-    <div>Machine learning, deep learning, computer vision, object detection, data annotation and quality review</div>
+        <div class="skills-label">DevOps</div>
+        <div class="skills-value">Docker, Git, GitHub, containerized deployment, production troubleshooting</div>
 
-    <div class="skill-category">QA</div>
-    <div>Test planning, functional and regression testing, defect tracking, API validation</div>
-  </div>
+        <div class="skills-label">AI</div>
+        <div class="skills-value">Machine learning, deep learning, computer vision, object detection, data annotation and quality review</div>
 
-  <h2>RESEARCH</h2>
-  <p style="font-size: 0.94rem;">Master's research: &ldquo;Enhancing Small Object Detection for Security X-Ray Scanning&rdquo;. Deep-learning detection of small, difficult objects in X-ray images using the HiXray dataset (about 45,000 images, eight classes), evaluated with small-object recall, small-object mAP and overall detection performance.</p>
+        <div class="skills-label">QA</div>
+        <div class="skills-value">Test planning, functional and regression testing, defect tracking, API validation</div>
+      </div>
 
-  <h2>EDUCATION</h2>
+      <h2>Research</h2>
+      <p>Master's research: &ldquo;Enhancing Small Object Detection for Security X-Ray Scanning&rdquo;. Deep-learning detection of small, difficult objects in X-ray images using the HiXray dataset (about 45,000 images, eight classes), evaluated with small-object recall, small-object mAP and overall detection performance.</p>
 
-  <div class="education-item">
-    <div class="item-header">
-      <span class="item-title">MSc, Computer Engineering</span>
-      <span class="item-date">Completed</span>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-top">
+          <div class="entry-title">MSc, Computer Engineering</div>
+          <div class="entry-date">Completed</div>
+        </div>
+        <div class="entry-org">Addis Ababa Science and Technology University (AASTU)</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-top">
+          <div class="entry-title">BSc, Electrical and Computer Engineering</div>
+          <div class="entry-date">2020 – 2025 &nbsp;&middot;&nbsp; CGPA 3.71/4.00</div>
+        </div>
+        <div class="entry-org">Addis Ababa Science and Technology University (AASTU)</div>
+      </div>
+
+      <h2>Languages</h2>
+      <div class="languages">English (Fluent) &nbsp;&middot;&nbsp; Afaan Oromoo (Native) &nbsp;&middot;&nbsp; Amharic (Native)</div>
     </div>
-    <div class="item-subtitle">Addis Ababa Science and Technology University (AASTU)</div>
   </div>
-
-  <div class="education-item">
-    <div class="item-header">
-      <span class="item-title">BSc, Electrical and Computer Engineering</span>
-      <span class="item-date">2020 – 2025 &middot; CGPA 3.71/4.00</span>
-    </div>
-    <div class="item-subtitle">Addis Ababa Science and Technology University (AASTU)</div>
-  </div>
-
-  <h2>LANGUAGES</h2>
-  <p style="font-size: 0.94rem;">English (Fluent) &middot; Afaan Oromoo (Native) &middot; Amharic (Native)</p>
 </body>
 </html>

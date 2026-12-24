@@ -130,8 +130,8 @@ const Navbar: React.FC = () => {
 
         {/* Download CV Button (Desktop) */}
         <a
-          href="/meraol-updated-cv.pdf"
-          download="Meraol_Updated_CV.pdf"
+          href="/maraol-feye-cv.pdf"
+          download="Maraol_Feye_CV.pdf"
           className="btn-primary navbar__cv-btn"
         >
           Download CV
@@ -194,7 +194,7 @@ const Navbar: React.FC = () => {
                 }}
                 transition={{ duration: 0.3 }}
               >
-                <a href="/meraol-updated-cv.pdf" download="Meraol_Updated_CV.pdf" className="btn-primary navbar__mobile-cv-btn">
+                <a href="/maraol-feye-cv.pdf" download="Maraol_Feye_CV.pdf" className="btn-primary navbar__mobile-cv-btn">
                   Download CV
                 </a>
               </motion.li>
